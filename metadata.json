@@ -1,0 +1,7 @@
+{
+  "name": "TableScan Pro",
+  "description": "Transform images of tables into editable digital tables and professional Word documents instantly using AI-powered OCR and structure analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
